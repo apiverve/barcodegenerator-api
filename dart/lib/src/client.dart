@@ -50,7 +50,7 @@ final _formatPatterns = {
 ///
 /// Parameters:
 /// * [data] (required) - The data you want to generate a barcode from (string), up to 256 characters [maxLength: 256]
-/// * [type] (required) - The type of barcode you want to generate
+/// * [type] - The type of barcode you want to generate. Defaults to code128, which encodes any text; hyphenated and spaced names such as EAN-13, UPC-A and Code 128 are accepted
 /// * [lineColor] - The color of the barcode (default: #000000)
 /// * [backgroundColor] - The background color of the barcode (default: #ffffff)
 /// * [displayValue] - Whether to display the value below the barcode (default: true)
@@ -67,7 +67,7 @@ class BarcodegeneratorClient {
   /// Validation rules for parameters.
   static final Map<String, ValidationRule> _validationRules = <String, ValidationRule>{
     'data': ValidationRule(type: 'string', required: true, maxLength: 256),
-    'type': ValidationRule(type: 'string', required: true),
+    'type': ValidationRule(type: 'string', required: false),
     'lineColor': ValidationRule(type: 'string', required: false),
     'backgroundColor': ValidationRule(type: 'string', required: false),
     'displayValue': ValidationRule(type: 'boolean', required: false),

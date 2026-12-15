@@ -87,14 +87,14 @@ class BarcodegeneratorData {
 
 class BarcodegeneratorRequest {
   String data;
-  String type;
+  String? type;
   String? lineColor;
   String? backgroundColor;
   bool? displayValue;
 
   BarcodegeneratorRequest({
     required this.data,
-    required this.type,
+    this.type,
     this.lineColor,
     this.backgroundColor,
     this.displayValue,
@@ -102,7 +102,7 @@ class BarcodegeneratorRequest {
 
   Map<String, dynamic> toJson() => {
       'data': data,
-      'type': type,
+      if (type != null) 'type': type,
       if (lineColor != null) 'lineColor': lineColor,
       if (backgroundColor != null) 'backgroundColor': backgroundColor,
       if (displayValue != null) 'displayValue': displayValue,
