@@ -35,7 +35,7 @@ class Client
      */
     private const VALIDATION_RULES = [
         'data' => ['type' => 'string', 'required' => true, 'maxLength' => 256],
-        'type' => ['type' => 'string', 'required' => true],
+        'type' => ['type' => 'string', 'required' => false],
         'lineColor' => ['type' => 'string', 'required' => false],
         'backgroundColor' => ['type' => 'string', 'required' => false],
         'displayValue' => ['type' => 'boolean', 'required' => false],
