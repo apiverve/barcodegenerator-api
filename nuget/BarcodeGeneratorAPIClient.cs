@@ -68,7 +68,7 @@ namespace APIVerve.API.BarcodeGenerator
         private static readonly Dictionary<string, ValidationRule> _validationRules = new Dictionary<string, ValidationRule>
         {
             { "data", new ValidationRule { Type = "string", Required = true, MaxLength = 256 } },
-            { "type", new ValidationRule { Type = "string", Required = true } },
+            { "type", new ValidationRule { Type = "string", Required = false } },
             { "lineColor", new ValidationRule { Type = "string", Required = false } },
             { "backgroundColor", new ValidationRule { Type = "string", Required = false } },
             { "displayValue", new ValidationRule { Type = "boolean", Required = false } },

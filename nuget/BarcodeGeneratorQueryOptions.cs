@@ -17,7 +17,7 @@ namespace APIVerve.API.BarcodeGenerator
         public string Data { get; set; }
 
         /// <summary>
-        /// The type of barcode you want to generate
+        /// The type of barcode you want to generate. Defaults to code128, which encodes any text; hyphenated and spaced names such as EAN-13, UPC-A and Code 128 are accepted
         /// </summary>
         [JsonProperty("type")]
         public string Type { get; set; }
