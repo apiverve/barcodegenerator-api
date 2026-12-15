@@ -77,7 +77,10 @@ paths:
                     256 characters
                 type:
                   type: string
-                  description: The type of barcode you want to generate
+                  description: >-
+                    The type of barcode you want to generate. Defaults to
+                    code128, which encodes any text; hyphenated and spaced names
+                    such as EAN-13, UPC-A and Code 128 are accepted
                 lineColor:
                   type: string
                   description: 'The color of the barcode (default: #000000)'
@@ -108,7 +111,6 @@ paths:
                     (default: 2)
               required:
                 - data
-                - type
 components:
   securitySchemes:
     api_key:
