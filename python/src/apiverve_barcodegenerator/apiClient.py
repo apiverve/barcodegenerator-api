@@ -25,7 +25,7 @@ class BarcodegeneratorAPIClient:
     # Validation rules for parameters (generated from schema)
     VALIDATION_RULES = {
         "data": {"type": "string", "required": True, "maxLength": 256},
-        "type": {"type": "string", "required": True},
+        "type": {"type": "string", "required": False, "default": "code128"},
         "lineColor": {"type": "string", "required": False},
         "backgroundColor": {"type": "string", "required": False},
         "displayValue": {"type": "boolean", "required": False},
